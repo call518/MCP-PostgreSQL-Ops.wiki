@@ -52,6 +52,26 @@
 
 <img width="1166" height="403" alt="image" src="https://github.com/user-attachments/assets/6ed8d68a-55e0-4190-86e6-28f61fb38986" />
 
+### **get_table_schema_info**
+
+- "Show detailed schema information for the customers table in ecommerce database"
+<img width="1237" height="1052" alt="image" src="https://github.com/user-attachments/assets/0ea0e65c-f213-4d5e-bc03-4194c75acfa0" />
+
+- "Get column details and constraints for products table in ecommerce database"
+<img width="1237" height="965" alt="image" src="https://github.com/user-attachments/assets/4560e222-505c-4f40-8cd4-82949055d174" />
+
+- "Analyze table structure with indexes and foreign keys for orders table in sales schema of ecommerce database"
+<img width="1237" height="1135" alt="image" src="https://github.com/user-attachments/assets/4b4689f1-bbf5-4509-860a-d86be5220f3d" />
+
+- "Show schema overview for all tables in public schema of inventory database"
+<img width="1237" height="569" alt="image" src="https://github.com/user-attachments/assets/16391a56-477d-4591-aaeb-7f48ba65b132" />
+
+- "Get complete table structure including constraints and indexes for employees table in hr_system database"
+<img width="1237" height="1129" alt="image" src="https://github.com/user-attachments/assets/19ff1135-c0a2-419d-aec5-f47dece5f523" />
+
+- "Display column information with data types and constraints for inventory_items table in inventory database"
+<img width="1237" height="958" alt="image" src="https://github.com/user-attachments/assets/474db771-6a86-4ff7-88c7-7c317b54f093" />
+
 ### **get_user_list**
 
 - "List all database users and their roles"
