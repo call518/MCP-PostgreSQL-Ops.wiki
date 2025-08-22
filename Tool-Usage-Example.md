@@ -54,6 +54,10 @@
 
 ### **get_table_schema_info**
 
+📋 **Features**: Column types, constraints, indexes, foreign keys, table metadata
+
+⚠️ **Required**: `database_name` parameter must be specified
+
 - "Show detailed schema information for the customers table in ecommerce database"
 <img width="1237" height="1052" alt="image" src="https://github.com/user-attachments/assets/0ea0e65c-f213-4d5e-bc03-4194c75acfa0" />
 
