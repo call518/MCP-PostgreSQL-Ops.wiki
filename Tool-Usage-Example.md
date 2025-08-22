@@ -76,7 +76,7 @@
 - "Display column information with data types and constraints for inventory_items table in inventory database"
 <img width="1237" height="958" alt="image" src="https://github.com/user-attachments/assets/474db771-6a86-4ff7-88c7-7c317b54f093" />
 
-#### **get_database_schema_info**
+### **get_database_schema_info**
 
 📋 **Features**: Schema owners, permissions, object counts, sizes, contents
 
@@ -94,6 +94,28 @@
 - "Show schema overview with table counts and sizes for hr_system database"
 <img width="1237" height="291" alt="image" src="https://github.com/user-attachments/assets/ffc9122c-1e84-4284-8584-4a9aeee259cd" />
 
+### **get_table_relationships**
+
+📋 **Features**: Foreign key relationships (inbound/outbound), cross-schema dependencies, constraint details
+
+⚠️ **Required**: `database_name` parameter must be specified
+
+💡 **Usage**: Leave `table_name` empty for database-wide relationship analysis
+
+- "Show all relationships for customers table in ecommerce database"
+<img width="1237" height="604" alt="image" src="https://github.com/user-attachments/assets/e0997e7c-2199-47dc-a207-65c91fbb4f78" />
+
+- "Analyze foreign key relationships for orders table in sales schema of ecommerce database"
+<img width="1237" height="746" alt="image" src="https://github.com/user-attachments/assets/354acaf1-c0af-486e-98c2-40dbd2818cb3" />
+
+- "Get database-wide relationship overview for ecommerce database"
+<img width="1237" height="1110" alt="image" src="https://github.com/user-attachments/assets/7785f065-7fbe-460f-b7bd-e6e027ab1dbc" />
+
+- "Find all tables that reference products table in ecommerce database"
+<img width="1237" height="397" alt="image" src="https://github.com/user-attachments/assets/c919ae0c-a407-44c6-a680-3b17c35059ba" />
+
+- "Show cross-schema relationships in inventory database"
+<img width="1237" height="634" alt="image" src="https://github.com/user-attachments/assets/0493fd84-e70e-4233-b2c8-1c1e514a4275" />
 
 ### **get_user_list**
 
