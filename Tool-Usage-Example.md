@@ -10,9 +10,9 @@
 
 ### **get_active_connections**
 - "Show all active connections"
-<img width="1163" height="457" alt="image" src="https://github.com/user-attachments/assets/df030bb2-89f4-41c2-af39-6d2841ab9ce5" />
+<img width="1156" height="542" alt="image" src="https://github.com/user-attachments/assets/10ce9c09-34d0-4b13-affd-2691bf282d02" />
 - "List current sessions with database and user"
-<img width="1163" height="463" alt="image" src="https://github.com/user-attachments/assets/9b6a342a-583b-4188-aac2-a6bfb1c17b0e" />
+<img width="999" height="459" alt="image" src="https://github.com/user-attachments/assets/b1b6a1ab-6202-4bd2-b483-8be44ae4752e" />
 
 ### **get_postgresql_config**
 - "Show all PostgreSQL configuration parameters"
