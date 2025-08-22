@@ -76,6 +76,25 @@
 - "Display column information with data types and constraints for inventory_items table in inventory database"
 <img width="1237" height="958" alt="image" src="https://github.com/user-attachments/assets/474db771-6a86-4ff7-88c7-7c317b54f093" />
 
+#### **get_database_schema_info**
+
+📋 **Features**: Schema owners, permissions, object counts, sizes, contents
+
+⚠️ **Required**: `database_name` parameter must be specified
+
+- "Show all schemas in ecommerce database with their contents"
+<img width="1237" height="374" alt="image" src="https://github.com/user-attachments/assets/34704b3d-ccf5-41e7-8adf-88998ab4b3a6" />
+
+- "Get detailed information about sales schema in ecommerce database"
+<img width="1237" height="909" alt="image" src="https://github.com/user-attachments/assets/48e498e6-d69a-418a-8fff-4ad1c2195d18" />
+
+- "Analyze schema structure and permissions for inventory database"
+<img width="1237" height="993" alt="image" src="https://github.com/user-attachments/assets/4829e55a-3bc8-4bd7-a3af-b1c0f7ae22e6" />
+
+- "Show schema overview with table counts and sizes for hr_system database"
+<img width="1237" height="291" alt="image" src="https://github.com/user-attachments/assets/ffc9122c-1e84-4284-8584-4a9aeee259cd" />
+
+
 ### **get_user_list**
 
 - "List all database users and their roles"
